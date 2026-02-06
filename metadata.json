@@ -1,0 +1,7 @@
+{
+  "name": "TubeFrame Pro - YT Preview Generator",
+  "description": "A professional-grade YouTube video preview frame creator with dynamic template editing, real-time styling, and high-resolution PNG export capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
